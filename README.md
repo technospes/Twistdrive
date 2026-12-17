@@ -19,10 +19,15 @@ Scan the in-game QR code and turn your Android phone into a low-latency wireless
 
 ## 📸 Screenshots
 
-| Gameplay | Phone Controller |
-| :---: | :---: |
-| ![Twistdrive Gameplay](screenshots/01-gameplay.png) | ![Twistdrive Phone Controller](screenshots/02-controller.png) |
-| ![Twistdrive Multiplayer](screenshots/03-multiplayer.png) | ![Twistdrive Drift](screenshots/04-drift.png) |
+<p align="center">
+  <img src="screenshots/Twistdrive_Start_Screen.png" alt="Twistdrive Start Screen" width="32%" />
+  <img src="screenshots/Twistdrive_Login_Screen.png" alt="Twistdrive Login Screen" width="32%" />
+  <img src="screenshots/Twistdrive_CarSelect_Screen.png" alt="Twistdrive Car Select Screen" width="32%" />
+</p>
+<p align="center">
+  <img src="screenshots/Twistdrive_Map_Select_Screen.png" alt="Twistdrive Map Select Screen" width="48%" />
+  <img src="screenshots/In_Game_Screen.png" alt="Twistdrive In-Game Screen" width="48%" />
+</p>
 
 ---
 
