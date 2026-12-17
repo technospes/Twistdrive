@@ -18,6 +18,14 @@ Scan the in-game QR code and turn your Android phone into a low-latency wireless
 
 ---
 
+## 🎮 Game Walkthrough
+
+Full game walkthrough video coming soon.
+
+<!-- Add the hosted video here when available. A 130 MB video should be hosted externally rather than committed to this repository. -->
+
+---
+
 ## 📸 Screenshots
 
 <p align="center">
