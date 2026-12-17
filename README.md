@@ -5,6 +5,7 @@
 Scan the in-game QR code and turn your Android phone into a low-latency wireless steering wheel over local Wi-Fi—complete with tilt-to-steer, touch pedals, an H-pattern shifter, and cursor trackpad mode. No extra hardware needed.
 
 🎮 **Download & Play:** [technospes.itch.io/twistdrive](https://technospes.itch.io/twistdrive)  
+🎮 **Download & Play:** [technospes.gamejolt.io/twistdrive]([https://technospes.itch.io/twistdrive](https://technospes10.gamejolt.io/twistdrive))  
 📦 **Direct APK Downloads:** [Latest GitHub Release (v1.0)](https://github.com/technospes/Twistdrive/releases/latest)
 
 ---
