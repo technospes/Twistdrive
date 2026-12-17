@@ -20,9 +20,11 @@ Scan the in-game QR code and turn your Android phone into a low-latency wireless
 
 ## 🎮 Game Walkthrough
 
-Add `Twistdrive.mp4` to the [`Twistdrive Walkthrough`](Twistdrive%20Walkthrough/) folder, then watch or download it here:
+<video src="Twistdrive%20Walkthrough/Twistdrive.mp4" width="480" controls autoplay muted playsinline>
+  Your browser does not support embedded video. [Download the Twistdrive walkthrough](Twistdrive%20Walkthrough/Twistdrive.mp4).
+</video>
 
-[Watch the Twistdrive walkthrough](Twistdrive%20Walkthrough/Twistdrive.mp4)
+[Download the Twistdrive walkthrough](Twistdrive%20Walkthrough/Twistdrive.mp4)
 
 ---
 
