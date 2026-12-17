@@ -43,18 +43,40 @@ Scan the in-game QR code and turn your Android phone into a low-latency wireless
 
 ## 📲 Installation
 
+### Windows (64-bit PC)
+
+1. Download the Windows `.zip` archive from [technospes.itch.io/twistdrive](https://technospes.itch.io/twistdrive).
+2. Right-click the `.zip` file → **Extract All...** and choose a destination folder (keep the extracted executable and its `*_Data` folder together).
+3. Double-click **`Twistdrive.exe`** inside the extracted folder to launch the game.
+4. If Windows SmartScreen warns about an unrecognized indie build, click **More info** → **Run anyway**.
+
+### Linux (64-bit)
+
+1. Download the Linux `.zip` archive from [technospes.itch.io/twistdrive](https://technospes.itch.io/twistdrive) and extract all files into a folder (keeping the `.x86_64` binary and `*_Data` folder in the same directory).
+2. Open a terminal in that extracted folder and grant execute permissions:
+
+   ```bash
+   chmod +x Twistdrive.x86_64
+   ```
+
+   (Or right-click `Twistdrive.x86_64` in your file manager → **Properties** → **Permissions** → enable **Allow executing file as program**.)
+3. Launch the game from the terminal:
+
+   ```bash
+   ./Twistdrive.x86_64
+   ```
+
 ### Android / Android TV Game
+
 1. Download `Twistdrive_v1.0_Android.apk` from [Releases](https://github.com/technospes/Twistdrive/releases/latest) (or itch.io).
-2. Install the APK on your Android phone or Android TV *(enable "Install unknown apps" if prompted)*.
+2. Open the APK on your Android phone or Android TV and enable **Install unknown apps** for your browser/file manager if prompted, then tap **Install**.
 
 ### Optional: Phone Steering Wheel Controller (Android)
-1. Install `Twistdrive_Controller_v1.0.apk` from [Releases](https://github.com/technospes/Twistdrive/releases/latest).
-2. Connect your phone and PC/TV to the **same Wi-Fi network or mobile hotspot**.
-3. Open the pairing screen in **Twistdrive** and scan the QR code with the app.
 
-### Windows / Linux (64-bit)
-Download the full desktop builds directly from [technospes.itch.io/twistdrive](https://technospes.itch.io/twistdrive).
+1. Install `Twistdrive_Controller_v1.0.apk` from [Releases](https://github.com/technospes/Twistdrive/releases/latest) on your Android phone (enable **Install unknown apps** if prompted).
+2. Connect both your Android phone and your PC / Android TV to the same Wi-Fi network or mobile hotspot.
+3. Open the pairing screen in Twistdrive, scan the QR code with the controller app, and tap **RECENTER** once while holding the phone comfortably.
 
 ---
 
-*Built by [Technospes](https://technospes.vercel.app) · Official release repository (binaries only; source code is closed).*
+Built by [Technospes](https://technospes.vercel.app/) · Official release repository (binaries only; source code is closed).
