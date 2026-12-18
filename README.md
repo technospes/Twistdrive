@@ -92,3 +92,5 @@ Scan the in-game QR code and turn your Android phone into a low-latency wireless
 ---
 
 Built by [Technospes](https://technospes.vercel.app/) · Official release repository (binaries only; source code is closed).
+
+© 2026 Ayush Shukla. All rights reserved
